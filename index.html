@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <title>فروشگاه ساده</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>فروشگاه لوازم‌التحریر</h1>
+
+<div class="products">
+
+    <div class="product">
+        <img src="./download (1).jpg" alt="خودکار">
+        <h2>خودکار</h2>
+        <p class="price">25,000 تومان</p>
+        <button onclick="addToCart('خودکار')">افزودن به سبد خرید</button>
+    </div>
+
+    <div class="product">
+        <img src="./daftar.jpg" alt="دفتر">
+        <h2>دفتر</h2>
+        <p class="price">60,000 تومان</p>
+        <button onclick="addToCart('دفتر')">افزودن به سبد خرید</button>
+    </div>
+
+    <div class="product">
+        <img src="./medad.jpg" alt="مداد">
+        <h2>مداد</h2>
+        <p class="price">15,000 تومان</p>
+        <button onclick="addToCart('مداد')">افزودن به سبد خرید</button>
+    </div>
+
+    <div class="product">
+        <img src="./jamedadi.jpg" alt="جامدادی">
+        <h2>جامدادی</h2>
+        <p class="price">120,000 تومان</p>
+        <button onclick="addToCart('جامدادی')">افزودن به سبد خرید</button>
+    </div>
+
+    <div class="product">
+        <img src="./hilighter.jpg" alt="هایلایتر">
+        <h2>هایلایتر</h2>
+        <p class="price">30,000 تومان</p>
+        <button onclick="addToCart('هایلایتر')">افزودن به سبد خرید</button>
+    </div>
+
+</div>
+
+<div class="cart">
+    🛒 سبد خرید: 
+    <span id="cart-count">0</span>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
